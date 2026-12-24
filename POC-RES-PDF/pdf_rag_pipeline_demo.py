@@ -9,9 +9,9 @@ from langchain_community.embeddings import HuggingFaceEmbeddings
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 llm = ChatOpenAI(
-    model = "qwen3-vl-4b",
-    api_key= "not needed", # cannot be empty
-    base_url="http://localhost:1234/v1"
+    model = "",
+    api_key= "not needed", # placeholder
+    base_url=""
 )
 
 file = os.path.abspath(r"D:\Vasara\Restaurant-Food-Menu-Sample\Menu.pdf")
