@@ -22,9 +22,9 @@ embeddings = get_embeddings()
 retriever=retriever_setup()
 
 llm = ChatOpenAI(
-    model="qwen3-vl-4b",
-    api_key="not needed", # cannot be empty
-    base_url= "http://localhost:1234/v1"
+    model="",
+    api_key="not needed", #placeholder
+    base_url= ""
 )
 pipeline = RAG_Pipeline_v3(llm,retriever,embeddings)
 
