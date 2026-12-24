@@ -25,9 +25,9 @@ def run_pipeline(query:str,llm):
     return answer
 
 llm = ChatOpenAI(
-    model= "qwen3-vl-4b",
+    model= "",
     api_key="not necessary, just write some random string to avoid api connection error",
-    base_url="http://localhost:1234/v1"
+    base_url=""
 )
 query  = "Suggest a vegan starter before a main dish for Dinner."
 response = run_pipeline(query,llm)
