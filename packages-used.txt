@@ -1,0 +1,17 @@
+# Direct third-party dependencies and required runtime backends used by the
+# E-COM, POC-RES-DB, and POC-RES-PDF projects.
+# Python standard-library and transitive dependencies are not listed.
+Flask
+chromadb
+langchain-community
+langchain-core
+langchain-huggingface
+langchain-openai
+langchain-text-splitters
+numpy
+openpyxl
+pandas
+psycopg2
+PyMuPDF
+rank-bm25
+sentence-transformers
