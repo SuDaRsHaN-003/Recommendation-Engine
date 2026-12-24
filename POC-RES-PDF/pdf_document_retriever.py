@@ -3,7 +3,7 @@ from langchain_community.document_loaders import PyMuPDFLoader
 from rag_strategies.hybrid import Hybrid_Retrieval
 import os
 
-file = os.path.abspath(r"D:\Vasara\Restaurant-Food-Menu-Sample\Menu.pdf")
+file = os.path.abspath(r"")
 def retriever_setup(pdf_path : str = file,chunk_size : int =500,chunk_overlap : int = 50):
     # LOAD PDF
     try:
