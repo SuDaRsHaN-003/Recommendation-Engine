@@ -5,10 +5,10 @@ import psycopg2
 
 def getconnection():
     return psycopg2.connect(
-        host = 'localhost',
-        database = 'practice',
-        user = 'postgres',
-        password = 'susan@123'
+        host = '',
+        database = '',
+        user = '',
+        password = ''
     )
 
 def fetch_veganfoods():
