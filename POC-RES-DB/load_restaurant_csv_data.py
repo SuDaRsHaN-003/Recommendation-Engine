@@ -4,10 +4,10 @@ import pandas as pd
 
 def get_connection():
     return psycopg2.connect(
-        host = "localhost",
-        database = "practice",
-        user = "postgres",
-        password = "susan@123"
+        host = "",
+        database = "",
+        user = "",
+        password = ""
     )
 
 foods_df = pd.read_csv(os.path.abspath(r"D:\Vasara\Restaurant-Food-Menu-Sample\food.csv"))
