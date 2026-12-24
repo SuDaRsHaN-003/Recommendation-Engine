@@ -7,10 +7,10 @@ app = Flask(__name__)
 # DB Connection (Postgre SQL)
 def get_connection():
     return psycopg2.connect(
-        host = "localhost",
-        database = "practice",
-        user = "postgres",
-        password = "susan@123"
+        host = "",
+        database = "",
+        user = "",
+        password = ""
     )
 
 @app.route("/feedback",methods =["POST"])
