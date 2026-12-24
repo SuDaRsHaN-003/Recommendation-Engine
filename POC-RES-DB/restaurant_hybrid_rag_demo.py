@@ -41,9 +41,9 @@ def run_pipeline(query: str, llm, mode: str = "stuff"):
 
 # LLM Setup (local endpoint)
 llm = ChatOpenAI(
-    model="qwen3-vl-4b",
+    model="",
     api_key="dummy_key",   # Placeholder
-    base_url="http://localhost:1234/v1"
+    base_url=""
 )
 
 # Format The Response Received From LLM.
