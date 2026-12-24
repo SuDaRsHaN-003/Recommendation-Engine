@@ -4,9 +4,9 @@ from langchain_openai import ChatOpenAI
 
 # Initialize LLM
 llm = ChatOpenAI(
-    model="qwen3-vl-4b",
-    api_key="not needed",  # cannot be empty
-    base_url="http://localhost:1234/v1"
+    model="",
+    api_key="not needed",  #placeholder
+    base_url=""
 )
 
 class DummyEmbeddings:
