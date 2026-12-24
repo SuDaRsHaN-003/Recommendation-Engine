@@ -21,9 +21,9 @@ embeddings = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-
 
 # LLM setup (local endpoint)
 llm = ChatOpenAI(
-    model="qwen3-vl-4b",
+    model="",
     api_key="dummy_key",   # placeholder
-    base_url="http://localhost:1234/v1"
+    base_url=""
 )
 
 def choose_store(query: str):
