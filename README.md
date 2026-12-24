@@ -17,8 +17,6 @@ setup, and API.
 | [POC-RES-DB](POC-RES-DB/) | Recommend restaurant dishes from persisted vegan and general-menu Chroma stores. | [restaurant_recommendation_api.py](POC-RES-DB/restaurant_recommendation_api.py) | `POST /query` |
 | [POC-RES-PDF](POC-RES-PDF/) | Retrieve restaurant-menu content from a PDF and generate recommendations; includes feedback handling. | [restaurant_pdf_recommendation_api.py](POC-RES-PDF/restaurant_pdf_recommendation_api.py) | `POST /query` |
 
-Other exploratory material is in [initial tests](<initial tests/>) and
-[RES-QD](RES-QD/).
 
 ## How the POCs work
 
