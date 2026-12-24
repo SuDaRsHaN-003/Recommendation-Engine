@@ -19,9 +19,9 @@ retriever = Hybrid_Retrieval(vector_store=chroma_db)
 
 # Initialize LLM
 llm = OpenAI(
-    model="mistralai/ministral-3-3b",
-    api_key="dummy_key_123",
-    base_url="http://localhost:1234/v1"
+    model="",
+    api_key="",
+    base_url=""
 )
 
 # Create pipeline
