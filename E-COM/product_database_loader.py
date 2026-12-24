@@ -3,10 +3,10 @@ import psycopg2
 
 def get_db_connection():
     conn = psycopg2.connect(
-        host="localhost",
-        database="practice",
-        user="postgres",
-        password="susan@123"
+        host="",
+        database="",
+        user="",
+        password=""
     )
     return conn
 
