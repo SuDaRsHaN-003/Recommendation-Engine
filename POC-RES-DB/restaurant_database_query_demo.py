@@ -7,10 +7,10 @@ embeddings = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-
 
 def get_connection():
     return psycopg2.connect(
-        host = "localhost",
-        database = "practice",
-        user = "postgres",
-        password = "susan@123"
+        host = "",
+        database = "",
+        user = "",
+        password = ""
     )
 
 def fetch_veganfoods():
